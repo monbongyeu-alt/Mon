@@ -3,6 +3,3 @@ streamlit
 pandas
 numpy
 plotly
-yfinance
-vnstock
-requests
